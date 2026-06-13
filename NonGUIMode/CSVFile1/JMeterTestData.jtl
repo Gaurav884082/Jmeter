@@ -1,0 +1,461 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1767790697857,2724,HTTP Request,200,OK,HAB_HTML Report 1-3,text,true,,206498,412,5,5,https://www.hollandandbarrett.com/shop/offers/,55,0,26
+1767790697857,55,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,583,136,5,5,http://hollandandbarrett.com/shop/offers/,55,0,26
+1767790697914,1512,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,410,136,5,5,https://hollandandbarrett.com/shop/offers/,1512,0,1419
+1767790699427,1154,HTTP Request-2,200,OK,HAB_HTML Report 1-3,text,true,,205505,140,5,5,https://www.hollandandbarrett.com/shop/offers/,784,0,246
+1767790697321,3463,HTTP Request,200,OK,HAB_HTML Report 1-1,text,true,,390601,412,5,5,https://www.hollandandbarrett.com/shop/offers/,458,0,410
+1767790697321,474,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,583,136,5,5,http://hollandandbarrett.com/shop/offers/,458,0,410
+1767790697802,1622,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,410,136,5,5,https://hollandandbarrett.com/shop/offers/,1622,0,1526
+1767790699425,1359,HTTP Request-2,200,OK,HAB_HTML Report 1-1,text,true,,389608,140,5,5,https://www.hollandandbarrett.com/shop/offers/,787,0,293
+1767790698256,2533,HTTP Request,200,OK,HAB_HTML Report 1-4,text,true,,390607,412,5,5,https://www.hollandandbarrett.com/shop/offers/,55,0,28
+1767790698256,55,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,583,136,5,5,http://hollandandbarrett.com/shop/offers/,55,0,28
+1767790698312,1126,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,410,136,5,5,https://hollandandbarrett.com/shop/offers/,1126,0,1017
+1767790699439,1350,HTTP Request-2,200,OK,HAB_HTML Report 1-4,text,true,,389614,140,5,5,https://www.hollandandbarrett.com/shop/offers/,781,0,269
+1767790697465,3463,HTTP Request,200,OK,HAB_HTML Report 1-2,text,true,,207894,412,5,5,https://www.hollandandbarrett.com/shop/offers/,314,0,268
+1767790697465,330,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,583,136,5,5,http://hollandandbarrett.com/shop/offers/,314,0,268
+1767790697802,1617,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,410,136,5,5,https://hollandandbarrett.com/shop/offers/,1617,0,1524
+1767790699420,1508,HTTP Request-2,200,OK,HAB_HTML Report 1-2,text,true,,206901,140,5,5,https://www.hollandandbarrett.com/shop/offers/,1071,0,300
+1767790698652,2279,HTTP Request,200,OK,HAB_HTML Report 1-5,text,true,,390724,412,5,5,https://www.hollandandbarrett.com/shop/offers/,63,0,37
+1767790698652,63,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,583,136,5,5,http://hollandandbarrett.com/shop/offers/,63,0,37
+1767790698716,708,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,410,136,5,5,https://hollandandbarrett.com/shop/offers/,708,0,612
+1767790699425,1506,HTTP Request-2,200,OK,HAB_HTML Report 1-5,text,true,,389731,140,5,5,https://www.hollandandbarrett.com/shop/offers/,973,0,294
+1767790700589,1403,HTTP Request,200,OK,HAB_HTML Report 1-3,text,true,,292499,725,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,68,0,0
+1767790700589,68,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,626,179,5,5,http://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,68,0,0
+1767790700657,24,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,453,179,5,5,https://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,24,0,0
+1767790700681,102,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-3,,true,,580,183,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,102,0,0
+1767790700784,1208,HTTP Request-3,200,OK,HAB_HTML Report 1-3,text,true,,290840,184,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,821,0,0
+1767790700786,1264,HTTP Request,200,OK,HAB_HTML Report 1-1,text,true,,296520,725,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,27,0,0
+1767790700786,27,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,626,179,5,5,http://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,27,0,0
+1767790700813,29,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,453,179,5,5,https://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,29,0,0
+1767790700842,78,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-1,,true,,580,183,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,78,0,0
+1767790700920,1130,HTTP Request-3,200,OK,HAB_HTML Report 1-1,text,true,,294861,184,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,685,0,0
+1767790700790,1476,HTTP Request,200,OK,HAB_HTML Report 1-4,text,true,,291236,725,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,24,0,0
+1767790700790,24,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,626,179,5,5,http://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,24,0,0
+1767790700814,28,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,453,179,5,5,https://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,28,0,0
+1767790700842,78,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-4,,true,,580,183,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,78,0,0
+1767790700920,1346,HTTP Request-3,200,OK,HAB_HTML Report 1-4,text,true,,289577,184,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,971,0,0
+1767790700930,1533,HTTP Request,200,OK,HAB_HTML Report 1-2,text,true,,294186,725,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,34,0,0
+1767790700930,34,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,626,179,5,5,http://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,34,0,0
+1767790700965,31,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,453,179,5,5,https://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,31,0,0
+1767790700997,33,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-2,,true,,580,183,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,33,0,0
+1767790701030,1433,HTTP Request-3,200,OK,HAB_HTML Report 1-2,text,true,,292527,184,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,1056,0,0
+1767790700933,1671,HTTP Request,200,OK,HAB_HTML Report 1-5,text,true,,293969,725,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,36,0,0
+1767790700933,36,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,626,179,5,5,http://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,36,0,0
+1767790700970,26,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,453,179,5,5,https://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,26,0,0
+1767790700997,34,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-5,,true,,580,183,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,34,0,0
+1767790701031,1573,HTTP Request-3,200,OK,HAB_HTML Report 1-5,text,true,,292310,184,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,1202,0,0
+1767790701993,1399,HTTP Request,200,OK,HAB_HTML Report 1-3,text,true,,287474,677,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,26,0,0
+1767790701993,26,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,614,167,5,5,http://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,26,0,0
+1767790702020,31,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,441,167,5,5,https://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,31,0,0
+1767790702051,31,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-3,,true,,568,171,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,31,0,0
+1767790702082,1310,HTTP Request-3,200,OK,HAB_HTML Report 1-3,text,true,,285851,172,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,957,0,0
+1767790702051,1395,HTTP Request,200,OK,HAB_HTML Report 1-1,text,true,,286166,677,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,28,0,0
+1767790702051,28,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,614,167,5,5,http://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,28,0,0
+1767790702079,43,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,441,167,5,5,https://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,43,0,0
+1767790702123,64,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-1,,true,,568,171,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,64,0,0
+1767790702187,1259,HTTP Request-3,200,OK,HAB_HTML Report 1-1,text,true,,284543,172,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,853,0,0
+1767790702268,1379,HTTP Request,200,OK,HAB_HTML Report 1-4,text,true,,288805,677,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,25,0,0
+1767790702268,25,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,614,167,5,5,http://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,25,0,0
+1767790702293,30,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,441,167,5,5,https://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,30,0,0
+1767790702323,50,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-4,,true,,568,171,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,50,0,0
+1767790702373,1274,HTTP Request-3,200,OK,HAB_HTML Report 1-4,text,true,,287182,172,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,844,0,0
+1767790702465,1343,HTTP Request,200,OK,HAB_HTML Report 1-2,text,true,,288892,677,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,24,0,0
+1767790702465,24,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,614,167,5,5,http://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,24,0,0
+1767790702489,30,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,441,167,5,5,https://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,30,0,0
+1767790702520,28,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-2,,true,,568,171,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,28,0,0
+1767790702549,1259,HTTP Request-3,200,OK,HAB_HTML Report 1-2,text,true,,287269,172,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,772,0,0
+1767790702606,1381,HTTP Request,200,OK,HAB_HTML Report 1-5,text,true,,289019,677,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,24,0,0
+1767790702606,24,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,614,167,5,5,http://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,24,0,0
+1767790702631,29,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,441,167,5,5,https://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,29,0,0
+1767790702661,26,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-5,,true,,568,171,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,26,0,0
+1767790702687,1300,HTTP Request-3,200,OK,HAB_HTML Report 1-5,text,true,,287396,172,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,802,0,0
+1767790703395,1354,HTTP Request,200,OK,HAB_HTML Report 1-3,text,true,,291688,645,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,37,0,0
+1767790703395,37,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,606,159,5,5,http://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,37,0,0
+1767790703433,39,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,433,159,5,5,https://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,39,0,0
+1767790703472,32,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-3,,true,,560,163,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all,32,0,0
+1767790703505,1244,HTTP Request-3,200,OK,HAB_HTML Report 1-3,text,true,,290089,164,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,756,0,0
+1767790703448,1357,HTTP Request,200,OK,HAB_HTML Report 1-1,text,true,,292783,645,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,23,0,0
+1767790703448,23,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,606,159,5,5,http://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,23,0,0
+1767790703472,32,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,433,159,5,5,https://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,32,0,0
+1767790703505,32,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-1,,true,,560,163,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all,32,0,0
+1767790703538,1267,HTTP Request-3,200,OK,HAB_HTML Report 1-1,text,true,,291184,164,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,739,0,0
+1767790703649,1236,HTTP Request,200,OK,HAB_HTML Report 1-4,text,true,,290147,645,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,29,0,0
+1767790703649,29,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,606,159,5,5,http://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,29,0,0
+1767790703678,41,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,433,159,5,5,https://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,41,0,0
+1767790703720,49,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-4,,true,,560,163,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all,49,0,0
+1767790703770,1115,HTTP Request-3,200,OK,HAB_HTML Report 1-4,text,true,,288548,164,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,705,0,0
+1767790703810,1251,HTTP Request,200,OK,HAB_HTML Report 1-2,text,true,,294682,645,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,24,0,0
+1767790703810,24,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,606,159,5,5,http://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,24,0,0
+1767790703835,35,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,433,159,5,5,https://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,35,0,0
+1767790703870,25,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-2,,true,,560,163,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all,25,0,0
+1767790703896,1165,HTTP Request-3,200,OK,HAB_HTML Report 1-2,text,true,,293083,164,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,673,0,0
+1767790703989,1225,HTTP Request,200,OK,HAB_HTML Report 1-5,text,true,,291555,645,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,28,0,0
+1767790703989,28,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,606,159,5,5,http://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,28,0,0
+1767790704017,32,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,433,159,5,5,https://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,32,0,0
+1767790704050,36,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-5,,true,,560,163,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all,36,0,0
+1767790704087,1127,HTTP Request-3,200,OK,HAB_HTML Report 1-5,text,true,,289956,164,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,634,0,0
+1767790704887,1580,HTTP Request,200,OK,HAB_HTML Report 1-4,text,true,,261501,593,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,28,0,0
+1767790704887,28,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,593,146,5,5,http://hollandandbarrett.com/shop/highlights/new-in,28,0,0
+1767790704916,31,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,420,146,5,5,https://hollandandbarrett.com/shop/highlights/new-in,31,0,0
+1767790704948,30,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-4,,true,,547,150,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in,29,0,0
+1767790704978,1489,HTTP Request-3,200,OK,HAB_HTML Report 1-4,text,true,,259941,151,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,998,0,0
+1767790705215,1486,HTTP Request,200,OK,HAB_HTML Report 1-5,text,true,,262766,593,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,30,0,0
+1767790705215,30,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,593,146,5,5,http://hollandandbarrett.com/shop/highlights/new-in,30,0,0
+1767790705245,35,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,420,146,5,5,https://hollandandbarrett.com/shop/highlights/new-in,35,0,0
+1767790705280,33,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-5,,true,,547,150,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in,33,0,0
+1767790705314,1387,HTTP Request-3,200,OK,HAB_HTML Report 1-5,text,true,,261206,151,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,990,0,0
+1767790704751,1964,HTTP Request,200,OK,HAB_HTML Report 1-3,text,true,,261428,593,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,34,0,0
+1767790704751,34,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,593,146,5,5,http://hollandandbarrett.com/shop/highlights/new-in,34,0,0
+1767790704786,56,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,420,146,5,5,https://hollandandbarrett.com/shop/highlights/new-in,56,0,0
+1767790704843,31,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-3,,true,,547,150,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in,31,0,0
+1767790704874,1841,HTTP Request-3,200,OK,HAB_HTML Report 1-3,text,true,,259868,151,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,1354,0,0
+1767790705062,1691,HTTP Request,200,OK,HAB_HTML Report 1-2,text,true,,262961,593,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,22,0,0
+1767790705062,22,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,593,146,5,5,http://hollandandbarrett.com/shop/highlights/new-in,22,0,0
+1767790705085,37,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,420,146,5,5,https://hollandandbarrett.com/shop/highlights/new-in,37,0,0
+1767790705123,31,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-2,,true,,547,150,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in,31,0,0
+1767790705154,1599,HTTP Request-3,200,OK,HAB_HTML Report 1-2,text,true,,261401,151,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,1165,0,0
+1767790704806,1959,HTTP Request,200,OK,HAB_HTML Report 1-1,text,true,,261590,593,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,35,0,0
+1767790704806,35,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,593,146,5,5,http://hollandandbarrett.com/shop/highlights/new-in,35,0,0
+1767790704842,32,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,420,146,5,5,https://hollandandbarrett.com/shop/highlights/new-in,32,0,0
+1767790704874,40,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-1,,true,,547,150,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in,40,0,0
+1767790704914,1851,HTTP Request-3,200,OK,HAB_HTML Report 1-1,text,true,,260030,151,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,1486,0,0
+1767790706717,721,HTTP Request,200,OK,HAB_HTML Report 1-3,text,true,,297862,693,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,30,0,0
+1767790706717,30,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,618,171,5,5,http://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,30,0,0
+1767790706747,45,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,445,171,5,5,https://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,45,0,0
+1767790706793,47,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-3,,true,,572,175,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,47,0,0
+1767790706840,598,HTTP Request-3,200,OK,HAB_HTML Report 1-3,text,true,,296227,176,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,511,0,0
+1767790706754,702,HTTP Request,200,OK,HAB_HTML Report 1-2,text,true,,299082,693,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,36,0,0
+1767790706754,36,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,618,171,5,5,http://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,36,0,0
+1767790706791,47,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,445,171,5,5,https://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,47,0,0
+1767790706838,32,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-2,,true,,572,175,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,32,0,0
+1767790706871,585,HTTP Request-3,200,OK,HAB_HTML Report 1-2,text,true,,297447,176,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,482,0,0
+1767790706703,756,HTTP Request,200,OK,HAB_HTML Report 1-5,text,true,,297690,693,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,25,0,0
+1767790706703,25,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,618,171,5,5,http://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,25,0,0
+1767790706728,25,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,445,171,5,5,https://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,25,0,0
+1767790706753,44,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-5,,true,,572,175,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,44,0,0
+1767790706797,662,HTTP Request-3,200,OK,HAB_HTML Report 1-5,text,true,,296055,176,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,550,0,0
+1767790706468,1253,HTTP Request,200,OK,HAB_HTML Report 1-4,text,true,,299117,693,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,33,0,0
+1767790706468,34,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,618,171,5,5,http://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,33,0,0
+1767790706502,21,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,445,171,5,5,https://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,21,0,0
+1767790706523,36,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-4,,true,,572,175,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,36,0,0
+1767790706559,1162,HTTP Request-3,200,OK,HAB_HTML Report 1-4,text,true,,297482,176,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,783,0,0
+1767790706767,1423,HTTP Request,200,OK,HAB_HTML Report 1-1,text,true,,299152,693,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,24,0,0
+1767790706767,24,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,618,171,5,5,http://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,24,0,0
+1767790706791,48,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,445,171,5,5,https://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,48,0,0
+1767790706839,30,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-1,,true,,572,175,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,30,0,0
+1767790706870,1320,HTTP Request-3,200,OK,HAB_HTML Report 1-1,text,true,,297517,176,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,831,0,0
+1767790707459,1197,HTTP Request,200,OK,HAB_HTML Report 1-5,text,true,,264706,451,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,26,0,0
+1767790707459,26,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,596,149,5,5,http://hollandandbarrett.com/shop/highlights/trending/,26,0,0
+1767790707486,26,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,423,149,5,5,https://hollandandbarrett.com/shop/highlights/trending/,26,0,0
+1767790707513,1143,HTTP Request-2,200,OK,HAB_HTML Report 1-5,text,true,,263687,153,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,639,0,0
+1767790707457,1204,HTTP Request,200,OK,HAB_HTML Report 1-2,text,true,,266032,451,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,28,0,0
+1767790707457,28,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,596,149,5,5,http://hollandandbarrett.com/shop/highlights/trending/,28,0,0
+1767790707486,26,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,423,149,5,5,https://hollandandbarrett.com/shop/highlights/trending/,26,0,0
+1767790707513,1148,HTTP Request-2,200,OK,HAB_HTML Report 1-2,text,true,,265013,153,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,773,0,0
+1767790707438,1224,HTTP Request,200,OK,HAB_HTML Report 1-3,text,true,,266038,451,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,32,0,0
+1767790707438,32,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,596,149,5,5,http://hollandandbarrett.com/shop/highlights/trending/,32,0,0
+1767790707471,41,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,423,149,5,5,https://hollandandbarrett.com/shop/highlights/trending/,41,0,0
+1767790707513,1149,HTTP Request-2,200,OK,HAB_HTML Report 1-3,text,true,,265019,153,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,644,0,0
+1767790707721,1407,HTTP Request,200,OK,HAB_HTML Report 1-4,text,true,,266107,451,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,25,0,0
+1767790707721,25,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,596,149,5,5,http://hollandandbarrett.com/shop/highlights/trending/,25,0,0
+1767790707747,30,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,423,149,5,5,https://hollandandbarrett.com/shop/highlights/trending/,30,0,0
+1767790707778,1350,HTTP Request-2,200,OK,HAB_HTML Report 1-4,text,true,,265088,153,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,825,0,0
+1767790708191,1527,HTTP Request,200,OK,HAB_HTML Report 1-1,text,true,,267454,451,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,27,0,0
+1767790708191,27,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,596,149,5,5,http://hollandandbarrett.com/shop/highlights/trending/,27,0,0
+1767790708218,31,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,423,149,5,5,https://hollandandbarrett.com/shop/highlights/trending/,31,0,0
+1767790708249,1469,HTTP Request-2,200,OK,HAB_HTML Report 1-1,text,true,,266435,153,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,1037,0,0
+1767790708663,1379,HTTP Request,200,OK,HAB_HTML Report 1-3,text,true,,268898,621,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,21,0,0
+1767790708663,21,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,600,153,5,5,http://hollandandbarrett.com/shop/medicines-and-healthcare,21,0,0
+1767790708685,28,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,427,153,5,5,https://hollandandbarrett.com/shop/medicines-and-healthcare,28,0,0
+1767790708714,28,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-3,,true,,554,157,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare,28,0,0
+1767790708742,1300,HTTP Request-3,200,OK,HAB_HTML Report 1-3,text,true,,267317,158,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,788,0,0
+1767790708662,1469,HTTP Request,200,OK,HAB_HTML Report 1-2,text,true,,268816,621,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,22,0,0
+1767790708662,22,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,600,153,5,5,http://hollandandbarrett.com/shop/medicines-and-healthcare,22,0,0
+1767790708685,28,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,427,153,5,5,https://hollandandbarrett.com/shop/medicines-and-healthcare,28,0,0
+1767790708714,32,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-2,,true,,554,157,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare,32,0,0
+1767790708746,1385,HTTP Request-3,200,OK,HAB_HTML Report 1-2,text,true,,267235,158,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,844,0,0
+1767790708658,1481,HTTP Request,200,OK,HAB_HTML Report 1-5,text,true,,268856,621,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,26,0,0
+1767790708658,27,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,600,153,5,5,http://hollandandbarrett.com/shop/medicines-and-healthcare,26,0,0
+1767790708685,28,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,427,153,5,5,https://hollandandbarrett.com/shop/medicines-and-healthcare,28,0,0
+1767790708714,30,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-5,,true,,554,157,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare,30,0,0
+1767790708745,1394,HTTP Request-3,200,OK,HAB_HTML Report 1-5,text,true,,267275,158,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,903,0,0
+1767790709719,587,HTTP Request,200,OK,HAB_HTML Report 1-1,text,true,,271697,621,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,30,0,0
+1767790709719,31,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,600,153,5,5,http://hollandandbarrett.com/shop/medicines-and-healthcare,30,0,0
+1767790709751,31,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,427,153,5,5,https://hollandandbarrett.com/shop/medicines-and-healthcare,31,0,0
+1767790709782,31,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-1,,true,,554,157,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare,31,0,0
+1767790709814,492,HTTP Request-3,200,OK,HAB_HTML Report 1-1,text,true,,270116,158,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,352,0,0
+1767790709129,1492,HTTP Request,200,OK,HAB_HTML Report 1-4,text,true,,272887,621,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,27,0,0
+1767790709129,27,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,600,153,5,5,http://hollandandbarrett.com/shop/medicines-and-healthcare,27,0,0
+1767790709156,27,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,427,153,5,5,https://hollandandbarrett.com/shop/medicines-and-healthcare,27,0,0
+1767790709184,34,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-4,,true,,554,157,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare,34,0,0
+1767790709219,1402,HTTP Request-3,200,OK,HAB_HTML Report 1-4,text,true,,271306,158,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,866,0,0
+1767790710621,350,HTTP Request,404,Not Found,HAB_HTML Report 1-4,text,false,,234812,403,5,5,https://www.hollandandbarrett.com/api/users,48,0,0
+1767790710621,48,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,580,133,5,5,http://hollandandbarrett.com/api/users,48,0,0
+1767790710670,29,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,407,133,5,5,https://hollandandbarrett.com/api/users,29,0,0
+1767790710699,272,HTTP Request-2,404,Not Found,HAB_HTML Report 1-4,text,false,,233825,137,5,5,https://www.hollandandbarrett.com/api/users,245,0,0
+1767790710049,1074,HTTP Request,404,Not Found,HAB_HTML Report 1-3,text,false,,232206,403,5,5,https://www.hollandandbarrett.com/api/users,40,0,0
+1767790710049,40,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,580,133,5,5,http://hollandandbarrett.com/api/users,40,0,0
+1767790710090,27,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,407,133,5,5,https://hollandandbarrett.com/api/users,27,0,0
+1767790710118,1005,HTTP Request-2,404,Not Found,HAB_HTML Report 1-3,text,false,,231219,137,5,5,https://www.hollandandbarrett.com/api/users,524,0,0
+1767790710133,1074,HTTP Request,404,Not Found,HAB_HTML Report 1-2,text,false,,233537,403,5,5,https://www.hollandandbarrett.com/api/users,26,0,0
+1767790710133,26,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,580,133,5,5,http://hollandandbarrett.com/api/users,26,0,0
+1767790710160,53,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,407,133,5,5,https://hollandandbarrett.com/api/users,53,0,0
+1767790710213,994,HTTP Request-2,404,Not Found,HAB_HTML Report 1-2,text,false,,232550,137,5,5,https://www.hollandandbarrett.com/api/users,516,0,0
+1767790710140,1244,HTTP Request,404,Not Found,HAB_HTML Report 1-5,text,false,,234895,403,5,5,https://www.hollandandbarrett.com/api/users,26,0,0
+1767790710140,26,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,580,133,5,5,http://hollandandbarrett.com/api/users,26,0,0
+1767790710166,48,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,407,133,5,5,https://hollandandbarrett.com/api/users,48,0,0
+1767790710215,1169,HTTP Request-2,404,Not Found,HAB_HTML Report 1-5,text,false,,233908,137,5,5,https://www.hollandandbarrett.com/api/users,681,0,0
+1767790710975,540,HTTP Request,404,Not Found,HAB_HTML Report 1-4,text,false,,230945,400,5,5,https://www.hollandandbarrett.com/api/data,24,0,0
+1767790710975,24,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,579,132,5,5,http://hollandandbarrett.com/api/data,24,0,0
+1767790711000,46,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,406,132,5,5,https://hollandandbarrett.com/api/data,46,0,0
+1767790711047,468,HTTP Request-2,404,Not Found,HAB_HTML Report 1-4,text,false,,229960,136,5,5,https://www.hollandandbarrett.com/api/data,349,0,0
+1767790710307,1219,HTTP Request,404,Not Found,HAB_HTML Report 1-1,text,false,,233523,403,5,5,https://www.hollandandbarrett.com/api/users,26,0,0
+1767790710307,26,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,580,133,5,5,http://hollandandbarrett.com/api/users,26,0,0
+1767790710333,29,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,407,133,5,5,https://hollandandbarrett.com/api/users,29,0,0
+1767790710362,1164,HTTP Request-2,404,Not Found,HAB_HTML Report 1-1,text,false,,232536,137,5,5,https://www.hollandandbarrett.com/api/users,672,0,0
+1767790711124,510,HTTP Request,404,Not Found,HAB_HTML Report 1-3,text,false,,235177,400,5,5,https://www.hollandandbarrett.com/api/data,27,0,0
+1767790711124,27,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,579,132,5,5,http://hollandandbarrett.com/api/data,27,0,0
+1767790711152,24,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,406,132,5,5,https://hollandandbarrett.com/api/data,24,0,0
+1767790711177,457,HTTP Request-2,404,Not Found,HAB_HTML Report 1-3,text,false,,234192,136,5,5,https://www.hollandandbarrett.com/api/data,373,0,0
+1767790711208,436,HTTP Request,404,Not Found,HAB_HTML Report 1-2,text,false,,233500,400,5,5,https://www.hollandandbarrett.com/api/data,25,0,0
+1767790711208,26,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,579,132,5,5,http://hollandandbarrett.com/api/data,25,0,0
+1767790711234,28,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,406,132,5,5,https://hollandandbarrett.com/api/data,28,0,0
+1767790711262,382,HTTP Request-2,404,Not Found,HAB_HTML Report 1-2,text,false,,232515,136,5,5,https://www.hollandandbarrett.com/api/data,327,0,0
+1767790711386,688,HTTP Request,404,Not Found,HAB_HTML Report 1-5,text,false,,233517,400,5,5,https://www.hollandandbarrett.com/api/data,25,0,0
+1767790711386,25,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,579,132,5,5,http://hollandandbarrett.com/api/data,25,0,0
+1767790711412,57,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,406,132,5,5,https://hollandandbarrett.com/api/data,57,0,0
+1767790711469,605,HTTP Request-2,404,Not Found,HAB_HTML Report 1-5,text,false,,232532,136,5,5,https://www.hollandandbarrett.com/api/data,584,0,0
+1767790711517,1124,HTTP Request,200,OK,HAB_HTML Report 1-4,text,true,,209399,412,5,5,https://www.hollandandbarrett.com/shop/offers/,24,0,0
+1767790711517,24,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,583,136,5,5,http://hollandandbarrett.com/shop/offers/,24,0,0
+1767790711541,25,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,410,136,5,5,https://hollandandbarrett.com/shop/offers/,25,0,0
+1767790711566,1075,HTTP Request-2,200,OK,HAB_HTML Report 1-4,text,true,,208406,140,5,5,https://www.hollandandbarrett.com/shop/offers/,645,0,0
+1767790711635,1069,HTTP Request,200,OK,HAB_HTML Report 1-3,text,true,,206492,412,5,5,https://www.hollandandbarrett.com/shop/offers/,25,0,0
+1767790711635,25,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,583,136,5,5,http://hollandandbarrett.com/shop/offers/,25,0,0
+1767790711661,25,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,410,136,5,5,https://hollandandbarrett.com/shop/offers/,25,0,0
+1767790711686,1018,HTTP Request-2,200,OK,HAB_HTML Report 1-3,text,true,,205499,140,5,5,https://www.hollandandbarrett.com/shop/offers/,543,0,0
+1767790711527,1304,HTTP Request,404,Not Found,HAB_HTML Report 1-1,text,false,,233678,400,5,5,https://www.hollandandbarrett.com/api/data,37,0,0
+1767790711527,37,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,579,132,5,5,http://hollandandbarrett.com/api/data,37,0,0
+1767790711565,67,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,406,132,5,5,https://hollandandbarrett.com/api/data,67,0,0
+1767790711632,1199,HTTP Request-2,404,Not Found,HAB_HTML Report 1-1,text,false,,232693,136,5,5,https://www.hollandandbarrett.com/api/data,621,0,0
+1767790711646,1219,HTTP Request,200,OK,HAB_HTML Report 1-2,text,true,,390680,412,5,5,https://www.hollandandbarrett.com/shop/offers/,21,0,0
+1767790711646,21,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,583,136,5,5,http://hollandandbarrett.com/shop/offers/,21,0,0
+1767790711668,24,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,410,136,5,5,https://hollandandbarrett.com/shop/offers/,24,0,0
+1767790711692,1173,HTTP Request-2,200,OK,HAB_HTML Report 1-2,text,true,,389687,140,5,5,https://www.hollandandbarrett.com/shop/offers/,593,0,0
+1767790712831,462,HTTP Request,200,OK,HAB_HTML Report 1-1,text,true,,206499,412,5,5,https://www.hollandandbarrett.com/shop/offers/,34,0,0
+1767790712831,34,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,583,136,5,5,http://hollandandbarrett.com/shop/offers/,34,0,0
+1767790712866,30,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,410,136,5,5,https://hollandandbarrett.com/shop/offers/,30,0,0
+1767790712896,397,HTTP Request-2,200,OK,HAB_HTML Report 1-1,text,true,,205506,140,5,5,https://www.hollandandbarrett.com/shop/offers/,390,0,0
+1767790712076,1218,HTTP Request,200,OK,HAB_HTML Report 1-5,text,true,,207832,412,5,5,https://www.hollandandbarrett.com/shop/offers/,25,0,0
+1767790712076,25,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,583,136,5,5,http://hollandandbarrett.com/shop/offers/,25,0,0
+1767790712102,22,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,410,136,5,5,https://hollandandbarrett.com/shop/offers/,22,0,0
+1767790712125,1169,HTTP Request-2,200,OK,HAB_HTML Report 1-5,text,true,,206839,140,5,5,https://www.hollandandbarrett.com/shop/offers/,726,0,0
+1767790712642,2187,HTTP Request,200,OK,HAB_HTML Report 1-4,text,true,,293843,725,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,23,0,0
+1767790712642,24,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,626,179,5,5,http://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,23,0,0
+1767790712666,26,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,453,179,5,5,https://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,26,0,0
+1767790712693,52,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-4,,true,,580,183,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,52,0,0
+1767790712746,2083,HTTP Request-3,200,OK,HAB_HTML Report 1-4,text,true,,292184,184,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,1662,0,0
+1767790712866,1967,HTTP Request,200,OK,HAB_HTML Report 1-2,text,true,,297830,725,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,28,0,0
+1767790712866,28,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,626,179,5,5,http://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,28,0,0
+1767790712895,32,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,453,179,5,5,https://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,32,0,0
+1767790712928,31,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-2,,true,,580,183,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,31,0,0
+1767790712960,1873,HTTP Request-3,200,OK,HAB_HTML Report 1-2,text,true,,296171,184,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,1448,0,0
+1767790713295,1602,HTTP Request,200,OK,HAB_HTML Report 1-5,text,true,,293779,725,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,42,0,0
+1767790713295,42,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,626,179,5,5,http://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,42,0,0
+1767790713338,75,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,453,179,5,5,https://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,75,0,0
+1767790713413,33,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-5,,true,,580,183,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,33,0,0
+1767790713447,1450,HTTP Request-3,200,OK,HAB_HTML Report 1-5,text,true,,292120,184,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,959,0,0
+1767790713295,1649,HTTP Request,200,OK,HAB_HTML Report 1-1,text,true,,291097,725,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,42,0,0
+1767790713295,42,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,626,179,5,5,http://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,42,0,0
+1767790713338,75,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,453,179,5,5,https://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,75,0,0
+1767790713413,29,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-1,,true,,580,183,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,29,0,0
+1767790713443,1501,HTTP Request-3,200,OK,HAB_HTML Report 1-1,text,true,,289438,184,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,963,0,0
+1767790714831,436,HTTP Request,200,OK,HAB_HTML Report 1-4,text,true,,292800,677,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,35,0,0
+1767790714831,35,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,614,167,5,5,http://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,35,0,0
+1767790714866,32,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,441,167,5,5,https://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,32,0,0
+1767790714898,29,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-4,,true,,568,171,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,29,0,0
+1767790714927,340,HTTP Request-3,200,OK,HAB_HTML Report 1-4,text,true,,291177,172,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,317,0,0
+1767790714899,598,HTTP Request,200,OK,HAB_HTML Report 1-5,text,true,,291460,677,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,25,0,0
+1767790714899,25,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,614,167,5,5,http://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,25,0,0
+1767790714925,32,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,441,167,5,5,https://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,32,0,0
+1767790714958,34,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-5,,true,,568,171,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,34,0,0
+1767790714993,504,HTTP Request-3,200,OK,HAB_HTML Report 1-5,text,true,,289837,172,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,360,0,0
+1767790714834,720,HTTP Request,200,OK,HAB_HTML Report 1-2,text,true,,286644,677,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,31,0,0
+1767790714834,31,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,614,167,5,5,http://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,31,0,0
+1767790714866,31,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,441,167,5,5,https://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,31,0,0
+1767790714898,31,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-2,,true,,568,171,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,31,0,0
+1767790714929,625,HTTP Request-3,200,OK,HAB_HTML Report 1-2,text,true,,285021,172,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,470,0,0
+1767790714945,647,HTTP Request,200,OK,HAB_HTML Report 1-1,text,true,,289196,677,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,25,0,0
+1767790714945,25,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,614,167,5,5,http://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,25,0,0
+1767790714970,44,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,441,167,5,5,https://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,44,0,0
+1767790715014,29,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-1,,true,,568,171,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,29,0,0
+1767790715044,548,HTTP Request-3,200,OK,HAB_HTML Report 1-1,text,true,,287573,172,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,402,0,0
+1767790712706,3097,HTTP Request,200,OK,HAB_HTML Report 1-3,text,true,,289785,725,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,39,0,0
+1767790712706,39,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,626,179,5,5,http://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,39,0,0
+1767790712746,26,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,453,179,5,5,https://hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,26,0,0
+1767790712773,28,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-3,,true,,580,183,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all,28,0,0
+1767790712801,3002,HTTP Request-3,200,OK,HAB_HTML Report 1-3,text,true,,288126,184,5,5,https://www.hollandandbarrett.com/shop/vitamins-supplements/vitamins-supplements-shop-all/,2381,0,0
+1767790715268,556,HTTP Request,200,OK,HAB_HTML Report 1-4,text,true,,295413,645,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,23,0,0
+1767790715268,23,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,606,159,5,5,http://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,23,0,0
+1767790715292,31,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,433,159,5,5,https://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,31,0,0
+1767790715323,46,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-4,,true,,560,163,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all,46,0,0
+1767790715370,454,HTTP Request-3,200,OK,HAB_HTML Report 1-4,text,true,,293814,164,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,433,0,0
+1767790715499,448,HTTP Request,200,OK,HAB_HTML Report 1-5,text,true,,291436,645,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,27,0,0
+1767790715499,27,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,606,159,5,5,http://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,27,0,0
+1767790715526,26,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,433,159,5,5,https://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,26,0,0
+1767790715553,35,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-5,,true,,560,163,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all,35,0,0
+1767790715588,359,HTTP Request-3,200,OK,HAB_HTML Report 1-5,text,true,,289837,164,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,334,0,0
+1767790715555,528,HTTP Request,200,OK,HAB_HTML Report 1-2,text,true,,290167,645,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,25,0,0
+1767790715555,26,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,606,159,5,5,http://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,25,0,0
+1767790715581,40,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,433,159,5,5,https://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,40,0,0
+1767790715622,35,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-2,,true,,560,163,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all,35,0,0
+1767790715657,426,HTTP Request-3,200,OK,HAB_HTML Report 1-2,text,true,,288568,164,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,395,0,0
+1767790715593,526,HTTP Request,200,OK,HAB_HTML Report 1-1,text,true,,290034,645,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,27,0,0
+1767790715593,27,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,606,159,5,5,http://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,27,0,0
+1767790715621,33,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,433,159,5,5,https://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,33,0,0
+1767790715654,28,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-1,,true,,560,163,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all,28,0,0
+1767790715683,436,HTTP Request-3,200,OK,HAB_HTML Report 1-1,text,true,,288435,164,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,393,0,0
+1767790715826,428,HTTP Request,200,OK,HAB_HTML Report 1-4,text,true,,262657,593,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,28,0,0
+1767790715826,28,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,593,146,5,5,http://hollandandbarrett.com/shop/highlights/new-in,28,0,0
+1767790715855,26,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,420,146,5,5,https://hollandandbarrett.com/shop/highlights/new-in,26,0,0
+1767790715881,31,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-4,,true,,547,150,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in,31,0,0
+1767790715912,342,HTTP Request-3,200,OK,HAB_HTML Report 1-4,text,true,,261097,151,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,307,0,0
+1767790715804,509,HTTP Request,200,OK,HAB_HTML Report 1-3,text,true,,290112,677,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,47,0,0
+1767790715804,47,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,614,167,5,5,http://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,47,0,0
+1767790715852,29,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,441,167,5,5,https://hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,29,0,0
+1767790715881,32,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-3,,true,,568,171,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all,32,0,0
+1767790715913,400,HTTP Request-3,200,OK,HAB_HTML Report 1-3,text,true,,288489,172,5,5,https://www.hollandandbarrett.com/shop/natural-beauty/natural-beauty-shop-all/,341,0,0
+1767790715947,487,HTTP Request,200,OK,HAB_HTML Report 1-5,text,true,,261326,593,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,28,0,0
+1767790715947,28,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,593,146,5,5,http://hollandandbarrett.com/shop/highlights/new-in,28,0,0
+1767790715975,31,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,420,146,5,5,https://hollandandbarrett.com/shop/highlights/new-in,31,0,0
+1767790716006,37,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-5,,true,,547,150,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in,37,0,0
+1767790716043,391,HTTP Request-3,200,OK,HAB_HTML Report 1-5,text,true,,259766,151,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,374,0,0
+1767790716085,481,HTTP Request,200,OK,HAB_HTML Report 1-2,text,true,,264074,593,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,25,0,0
+1767790716085,25,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,593,146,5,5,http://hollandandbarrett.com/shop/highlights/new-in,25,0,0
+1767790716110,37,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,420,146,5,5,https://hollandandbarrett.com/shop/highlights/new-in,37,0,0
+1767790716148,30,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-2,,true,,547,150,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in,30,0,0
+1767790716178,388,HTTP Request-3,200,OK,HAB_HTML Report 1-2,text,true,,262514,151,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,359,0,0
+1767790716120,467,HTTP Request,200,OK,HAB_HTML Report 1-1,text,true,,261301,593,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,32,0,0
+1767790716120,32,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,593,146,5,5,http://hollandandbarrett.com/shop/highlights/new-in,32,0,0
+1767790716152,24,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,420,146,5,5,https://hollandandbarrett.com/shop/highlights/new-in,24,0,0
+1767790716176,33,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-1,,true,,547,150,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in,33,0,0
+1767790716209,378,HTTP Request-3,200,OK,HAB_HTML Report 1-1,text,true,,259741,151,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,319,0,0
+1767790716313,467,HTTP Request,200,OK,HAB_HTML Report 1-3,text,true,,292618,645,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,23,0,0
+1767790716313,23,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,606,159,5,5,http://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,23,0,0
+1767790716336,36,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,433,159,5,5,https://hollandandbarrett.com/shop/food-drink/food-drink-shop-all,36,0,0
+1767790716372,36,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-3,,true,,560,163,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all,36,0,0
+1767790716408,372,HTTP Request-3,200,OK,HAB_HTML Report 1-3,text,true,,291019,164,5,5,https://www.hollandandbarrett.com/shop/food-drink/food-drink-shop-all/,337,0,0
+1767790716255,624,HTTP Request,200,OK,HAB_HTML Report 1-4,text,true,,300432,693,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,26,0,0
+1767790716255,26,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,618,171,5,5,http://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,26,0,0
+1767790716281,40,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,445,171,5,5,https://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,40,0,0
+1767790716322,31,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-4,,true,,572,175,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,31,0,0
+1767790716353,526,HTTP Request-3,200,OK,HAB_HTML Report 1-4,text,true,,298797,176,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,371,0,0
+1767790716435,533,HTTP Request,200,OK,HAB_HTML Report 1-5,text,true,,296366,693,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,26,0,0
+1767790716435,26,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,618,171,5,5,http://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,26,0,0
+1767790716461,58,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,445,171,5,5,https://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,58,0,0
+1767790716519,82,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-5,,true,,572,175,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,82,0,0
+1767790716601,367,HTTP Request-3,200,OK,HAB_HTML Report 1-5,text,true,,294731,176,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,350,0,0
+1767790716781,512,HTTP Request,200,OK,HAB_HTML Report 1-3,text,true,,261388,593,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,23,0,0
+1767790716781,23,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,593,146,5,5,http://hollandandbarrett.com/shop/highlights/new-in,23,0,0
+1767790716804,27,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,420,146,5,5,https://hollandandbarrett.com/shop/highlights/new-in,27,0,0
+1767790716831,34,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-3,,true,,547,150,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in,34,0,0
+1767790716865,428,HTTP Request-3,200,OK,HAB_HTML Report 1-3,text,true,,259828,151,5,5,https://www.hollandandbarrett.com/shop/highlights/new-in/,423,0,0
+1767790716880,529,HTTP Request,200,OK,HAB_HTML Report 1-4,text,true,,266033,451,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,24,0,0
+1767790716880,24,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,596,149,5,5,http://hollandandbarrett.com/shop/highlights/trending/,24,0,0
+1767790716904,29,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,423,149,5,5,https://hollandandbarrett.com/shop/highlights/trending/,29,0,0
+1767790716933,476,HTTP Request-2,200,OK,HAB_HTML Report 1-4,text,true,,265014,153,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,360,0,0
+1767790716968,542,HTTP Request,200,OK,HAB_HTML Report 1-5,text,true,,700926,451,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,28,0,0
+1767790716968,28,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,596,149,5,5,http://hollandandbarrett.com/shop/highlights/trending/,28,0,0
+1767790716996,26,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,423,149,5,5,https://hollandandbarrett.com/shop/highlights/trending/,26,0,0
+1767790717023,487,HTTP Request-2,200,OK,HAB_HTML Report 1-5,text,true,,699907,153,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,315,0,0
+1767790717294,526,HTTP Request,200,OK,HAB_HTML Report 1-3,text,true,,300341,693,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,45,0,0
+1767790717294,45,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,618,171,5,5,http://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,45,0,0
+1767790717340,37,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,445,171,5,5,https://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,37,0,0
+1767790717377,32,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-3,,true,,572,175,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,32,0,0
+1767790717409,411,HTTP Request-3,200,OK,HAB_HTML Report 1-3,text,true,,298706,176,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,391,0,0
+1767790716567,1292,HTTP Request,200,OK,HAB_HTML Report 1-2,text,true,,300445,693,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,37,0,0
+1767790716567,37,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,618,171,5,5,http://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,37,0,0
+1767790716605,28,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,445,171,5,5,https://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,28,0,0
+1767790716633,34,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-2,,true,,572,175,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,34,0,0
+1767790716667,1192,HTTP Request-3,200,OK,HAB_HTML Report 1-2,text,true,,298810,176,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,755,0,0
+1767790717410,502,HTTP Request,200,OK,HAB_HTML Report 1-4,text,true,,267478,621,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,40,0,0
+1767790717410,40,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,600,153,5,5,http://hollandandbarrett.com/shop/medicines-and-healthcare,40,0,0
+1767790717450,27,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,427,153,5,5,https://hollandandbarrett.com/shop/medicines-and-healthcare,27,0,0
+1767790717478,55,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-4,,true,,554,157,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare,55,0,0
+1767790717533,379,HTTP Request-3,200,OK,HAB_HTML Report 1-4,text,true,,265897,158,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,327,0,0
+1767790716589,1534,HTTP Request,200,OK,HAB_HTML Report 1-1,text,true,,299115,693,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,15,0,0
+1767790716589,16,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,618,171,5,5,http://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,15,0,0
+1767790716605,28,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,445,171,5,5,https://hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,28,0,0
+1767790716633,30,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-1,,true,,572,175,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all,30,0,0
+1767790716664,1459,HTTP Request-3,200,OK,HAB_HTML Report 1-1,text,true,,297480,176,5,5,https://www.hollandandbarrett.com/shop/sports-nutrition/sports-nutrition-shop-all/,895,0,0
+1767790717511,642,HTTP Request,200,OK,HAB_HTML Report 1-5,text,true,,270184,621,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,21,0,0
+1767790717511,21,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,600,153,5,5,http://hollandandbarrett.com/shop/medicines-and-healthcare,21,0,0
+1767790717533,32,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,427,153,5,5,https://hollandandbarrett.com/shop/medicines-and-healthcare,32,0,0
+1767790717566,35,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-5,,true,,554,157,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare,35,0,0
+1767790717601,552,HTTP Request-3,200,OK,HAB_HTML Report 1-5,text,true,,268603,158,5,5,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,410,0,0
+1767790717913,349,HTTP Request,404,Not Found,HAB_HTML Report 1-4,text,false,,233496,403,5,5,https://www.hollandandbarrett.com/api/users,51,0,0
+1767790717913,52,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,580,133,5,5,http://hollandandbarrett.com/api/users,51,0,0
+1767790717965,31,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,407,133,5,5,https://hollandandbarrett.com/api/users,31,0,0
+1767790717996,266,HTTP Request-2,404,Not Found,HAB_HTML Report 1-4,text,false,,232509,137,5,5,https://www.hollandandbarrett.com/api/users,258,0,0
+1767790717821,502,HTTP Request,200,OK,HAB_HTML Report 1-3,text,true,,264707,451,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,24,0,0
+1767790717821,24,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,596,149,5,5,http://hollandandbarrett.com/shop/highlights/trending/,24,0,0
+1767790717845,67,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,423,149,5,5,https://hollandandbarrett.com/shop/highlights/trending/,67,0,0
+1767790717912,411,HTTP Request-2,200,OK,HAB_HTML Report 1-3,text,true,,263688,153,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,402,0,0
+1767790717861,534,HTTP Request,200,OK,HAB_HTML Report 1-2,text,true,,263367,451,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,50,0,0
+1767790717861,51,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,596,149,5,5,http://hollandandbarrett.com/shop/highlights/trending/,50,0,0
+1767790717912,54,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,423,149,5,5,https://hollandandbarrett.com/shop/highlights/trending/,54,0,0
+1767790717967,428,HTTP Request-2,200,OK,HAB_HTML Report 1-2,text,true,,262348,153,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,410,0,0
+1767790718123,458,HTTP Request,200,OK,HAB_HTML Report 1-1,text,true,,267366,451,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,26,0,0
+1767790718123,26,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,596,149,5,5,http://hollandandbarrett.com/shop/highlights/trending/,26,0,0
+1767790718149,32,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,423,149,5,5,https://hollandandbarrett.com/shop/highlights/trending/,32,0,0
+1767790718182,399,HTTP Request-2,200,OK,HAB_HTML Report 1-1,text,true,,266347,153,5,5,https://www.hollandandbarrett.com/shop/highlights/trending/,256,0,0
+1767790718263,340,HTTP Request,404,Not Found,HAB_HTML Report 1-4,text,false,,234798,400,5,5,https://www.hollandandbarrett.com/api/data,22,0,0
+1767790718263,22,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-4,text,true,,579,132,5,5,http://hollandandbarrett.com/api/data,22,0,0
+1767790718286,31,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-4,,true,,406,132,5,5,https://hollandandbarrett.com/api/data,31,0,0
+1767790718317,286,HTTP Request-2,404,Not Found,HAB_HTML Report 1-4,text,false,,233813,136,5,5,https://www.hollandandbarrett.com/api/data,277,0,0
+1767790718154,527,HTTP Request,404,Not Found,HAB_HTML Report 1-5,text,false,,233526,403,4,4,https://www.hollandandbarrett.com/api/users,27,0,0
+1767790718154,27,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,580,133,4,4,http://hollandandbarrett.com/api/users,27,0,0
+1767790718182,29,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,407,133,4,4,https://hollandandbarrett.com/api/users,29,0,0
+1767790718211,470,HTTP Request-2,404,Not Found,HAB_HTML Report 1-5,text,false,,232539,137,4,4,https://www.hollandandbarrett.com/api/users,293,0,0
+1767790718324,427,HTTP Request,200,OK,HAB_HTML Report 1-3,text,true,,270102,621,4,4,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,24,0,0
+1767790718324,24,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,600,153,4,4,http://hollandandbarrett.com/shop/medicines-and-healthcare,24,0,0
+1767790718348,28,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,427,153,4,4,https://hollandandbarrett.com/shop/medicines-and-healthcare,28,0,0
+1767790718376,51,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-3,,true,,554,157,4,4,https://www.hollandandbarrett.com/shop/medicines-and-healthcare,51,0,0
+1767790718427,324,HTTP Request-3,200,OK,HAB_HTML Report 1-3,text,true,,268521,158,4,4,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,295,0,0
+1767790718395,447,HTTP Request,200,OK,HAB_HTML Report 1-2,text,true,,274160,621,4,4,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,27,0,0
+1767790718395,27,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,600,153,4,4,http://hollandandbarrett.com/shop/medicines-and-healthcare,27,0,0
+1767790718422,29,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,427,153,4,4,https://hollandandbarrett.com/shop/medicines-and-healthcare,29,0,0
+1767790718451,35,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-2,,true,,554,157,4,4,https://www.hollandandbarrett.com/shop/medicines-and-healthcare,35,0,0
+1767790718486,356,HTTP Request-3,200,OK,HAB_HTML Report 1-2,text,true,,272579,158,4,4,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,328,0,0
+1767790718682,337,HTTP Request,404,Not Found,HAB_HTML Report 1-5,text,false,,237580,400,4,4,https://www.hollandandbarrett.com/api/data,23,0,0
+1767790718682,23,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-5,text,true,,579,132,4,4,http://hollandandbarrett.com/api/data,23,0,0
+1767790718705,46,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-5,,true,,406,132,4,4,https://hollandandbarrett.com/api/data,46,0,0
+1767790718752,267,HTTP Request-2,404,Not Found,HAB_HTML Report 1-5,text,false,,236595,136,4,4,https://www.hollandandbarrett.com/api/data,246,0,0
+1767790718752,345,HTTP Request,404,Not Found,HAB_HTML Report 1-3,text,false,,232215,403,3,3,https://www.hollandandbarrett.com/api/users,29,0,0
+1767790718752,29,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,580,133,3,3,http://hollandandbarrett.com/api/users,29,0,0
+1767790718781,30,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,407,133,3,3,https://hollandandbarrett.com/api/users,30,0,0
+1767790718812,285,HTTP Request-2,404,Not Found,HAB_HTML Report 1-3,text,false,,231228,137,3,3,https://www.hollandandbarrett.com/api/users,272,0,0
+1767790718581,1579,HTTP Request,200,OK,HAB_HTML Report 1-1,text,true,,270143,621,3,3,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,29,0,0
+1767790718581,29,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,600,153,3,3,http://hollandandbarrett.com/shop/medicines-and-healthcare,29,0,0
+1767790718610,33,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,427,153,3,3,https://hollandandbarrett.com/shop/medicines-and-healthcare,33,0,0
+1767790718643,29,HTTP Request-2,301,Moved Permanently,HAB_HTML Report 1-1,,true,,554,157,3,3,https://www.hollandandbarrett.com/shop/medicines-and-healthcare,29,0,0
+1767790718672,1488,HTTP Request-3,200,OK,HAB_HTML Report 1-1,text,true,,268562,158,3,3,https://www.hollandandbarrett.com/shop/medicines-and-healthcare/,1478,0,0
+1767790719098,1067,HTTP Request,404,Not Found,HAB_HTML Report 1-3,text,false,,233518,400,3,3,https://www.hollandandbarrett.com/api/data,22,0,0
+1767790719098,23,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-3,text,true,,579,132,3,3,http://hollandandbarrett.com/api/data,22,0,0
+1767790719121,25,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-3,,true,,406,132,3,3,https://hollandandbarrett.com/api/data,25,0,0
+1767790719147,1018,HTTP Request-2,404,Not Found,HAB_HTML Report 1-3,text,false,,232533,136,3,3,https://www.hollandandbarrett.com/api/data,1010,0,0
+1767790718843,1325,HTTP Request,404,Not Found,HAB_HTML Report 1-2,text,false,,237541,403,3,3,https://www.hollandandbarrett.com/api/users,35,0,0
+1767790718843,35,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,580,133,3,3,http://hollandandbarrett.com/api/users,35,0,0
+1767790718879,28,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,407,133,3,3,https://hollandandbarrett.com/api/users,28,0,0
+1767790718908,1260,HTTP Request-2,404,Not Found,HAB_HTML Report 1-2,text,false,,236554,137,3,3,https://www.hollandandbarrett.com/api/users,1255,0,0
+1767790720169,467,HTTP Request,404,Not Found,HAB_HTML Report 1-2,text,false,,234908,400,2,2,https://www.hollandandbarrett.com/api/data,45,0,0
+1767790720169,46,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-2,text,true,,579,132,2,2,http://hollandandbarrett.com/api/data,45,0,0
+1767790720215,28,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-2,,true,,406,132,2,2,https://hollandandbarrett.com/api/data,28,0,0
+1767790720244,392,HTTP Request-2,404,Not Found,HAB_HTML Report 1-2,text,false,,233923,136,2,2,https://www.hollandandbarrett.com/api/data,378,0,0
+1767790720161,476,HTTP Request,404,Not Found,HAB_HTML Report 1-1,text,false,,234810,403,2,2,https://www.hollandandbarrett.com/api/users,49,0,0
+1767790720161,49,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,580,133,2,2,http://hollandandbarrett.com/api/users,49,0,0
+1767790720210,33,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,407,133,2,2,https://hollandandbarrett.com/api/users,33,0,0
+1767790720244,393,HTTP Request-2,404,Not Found,HAB_HTML Report 1-1,text,false,,233823,137,2,2,https://www.hollandandbarrett.com/api/users,307,0,0
+1767790720638,367,HTTP Request,404,Not Found,HAB_HTML Report 1-1,text,false,,233415,400,1,1,https://www.hollandandbarrett.com/api/data,22,0,0
+1767790720638,22,HTTP Request-0,301,Moved Permanently,HAB_HTML Report 1-1,text,true,,579,132,1,1,http://hollandandbarrett.com/api/data,22,0,0
+1767790720660,38,HTTP Request-1,301,Moved Permanently,HAB_HTML Report 1-1,,true,,406,132,1,1,https://hollandandbarrett.com/api/data,38,0,0
+1767790720699,306,HTTP Request-2,404,Not Found,HAB_HTML Report 1-1,text,false,,232430,136,1,1,https://www.hollandandbarrett.com/api/data,301,0,0
